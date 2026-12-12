@@ -14,6 +14,8 @@ hl.on("hyprland.start", function()
     hl.exec_cmd("waybar")
     hl.exec_cmd("swaync")
     hl.exec_cmd("blueman-applet") -- Bluetooth tray icon (waybar "tray")
+    -- Modo claro de día / oscuro de noche (como macOS). Lat/lon: AUTO_DARK_LAT/LON.
+    hl.exec_cmd("sh -c 'python3 ~/.config/hypr/scripts/auto-dark-mode.py >> /tmp/auto-dark-mode.log 2>&1'")
 
     hl.exec_cmd("awww-daemon")
     hl.exec_cmd("sh -lc 'sleep 1; /home/javi/.local/bin/awww-random /home/javi/Pictures/Wallpapers/EpicUltraWide 300 >> /tmp/awww-random.log 2>&1'")
