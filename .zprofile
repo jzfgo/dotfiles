@@ -12,6 +12,7 @@ export PATH="$PATH:/Users/javi/.docker/bin"
 
 export EDITOR="$(command -v nvim || command -v vim || command -v vi 2>/dev/null)"
 export VISUAL="$EDITOR"
+[[ "$TERM" != "dumb" && "$TERM" != "linux" ]] && export COLORTERM="${COLORTERM:-truecolor}"
 
 # Opt out of CLI telemetry
 export DO_NOT_TRACK=1                              # cross-tool convention: Claude Code, Bun, Supabase, gh…
