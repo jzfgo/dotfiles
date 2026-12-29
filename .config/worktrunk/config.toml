@@ -1,5 +1,6 @@
 # ~/.config/worktrunk/config.toml
 worktree-path = ".claude/worktrees/{{ branch | sanitize }}"
+skip-shell-integration-prompt = true
 
 [commit.generation]
 command = "MAX_THINKING_TOKENS=0 claude -p --no-session-persistence --model=haiku --tools='' --disable-slash-commands --setting-sources='' --system-prompt=''"
